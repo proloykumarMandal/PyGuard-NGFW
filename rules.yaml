@@ -1,0 +1,21 @@
+firewall_settings:
+  log_file: "firewall.log"
+
+blocked_ips:
+  - "192.168.1.50"
+
+blocked_ports:
+  - 23    # Telnet
+  - 445   # SMB
+
+ips_thresholds:
+  port_scan_limit: 10
+  syn_flood_limit: 50
+  time_window_seconds: 5
+
+dpi_signatures:
+  - "' OR 1=1"
+  - "UNION SELECT"
+  - "<script>"
+  - "DROP TABLE"
+  - "../etc/passwd"
