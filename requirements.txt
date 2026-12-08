@@ -1,0 +1,6 @@
+NetfilterQueue==1.1.0
+scapy==2.5.0
+PyYAML==6.0.1
+streamlit==1.32.0
+pandas==2.2.1
+pytest==8.1.1
